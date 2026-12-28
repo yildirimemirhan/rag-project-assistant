@@ -1,6 +1,6 @@
 projects/
 chroma_db/
-venv/
+.venv/
 __pycache__
 *.env
 static/
